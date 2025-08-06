@@ -1,0 +1,40 @@
+{
+  "name": "nuclino-mcp",
+  "version": "1.0.0",
+  "description": "A Model Context Protocol (MCP) server for seamless integration with Nuclino",
+  "type": "module",
+  "main": "build/index.js",
+  "scripts": {
+    "build": "tsc && node -e \"require('fs').chmodSync('build/index.js', '755')\"",
+    "dev": "tsc --watch",
+    "start": "node build/index.js",
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/danielrosehill/nuclino-mcp.git"
+  },
+  "keywords": [
+    "mcp",
+    "model-context-protocol",
+    "nuclino",
+    "notes",
+    "knowledge-management",
+    "ai-assistant"
+  ],
+  "author": "Daniel Rosehill",
+  "license": "MIT",
+  "bugs": {
+    "url": "https://github.com/danielrosehill/nuclino-mcp/issues"
+  },
+  "homepage": "https://github.com/danielrosehill/nuclino-mcp#readme",
+  "dependencies": {
+    "@modelcontextprotocol/sdk": "^1.0.0",
+    "axios": "^1.6.0",
+    "zod": "^3.22.0"
+  },
+  "devDependencies": {
+    "@types/node": "^20.0.0",
+    "typescript": "^5.0.0"
+  }
+}
